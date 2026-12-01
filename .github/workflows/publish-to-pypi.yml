@@ -64,15 +64,7 @@ jobs:
           echo "=== Wheel file contents ==="
           ls -la dist/*.whl
           echo "=== Checking METADATA in wheel ==="
-          python -c "
-import zipfile
-for whl in glob.glob('dist/*.whl'):
-    print(f'File: {whl}')
-    with zipfile.ZipFile(whl) as z:
-        meta = [f for f in z.namelist() if 'METADATA' in f][0]
-        print(z.read(meta).decode()[:400])
-"
-          import glob
+          python -c 'import zipfile, glob; [print(f"File: {w}\n{zipfile.ZipFile(w).read([f for f in zipfile.ZipFile(w).namelist() if "METADATA" in f][0]).decode()[:400]}") for w in glob.glob("dist/*.whl")]'
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v1
