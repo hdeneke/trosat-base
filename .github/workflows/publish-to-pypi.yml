@@ -36,13 +36,43 @@ jobs:
         run: |
           rm -rf dist/ build/ src/*.egg-info src/trosat*.egg-info
 
+      - name: List directory contents before build
+        run: |
+          echo "=== Before build ==="
+          ls -la
+          echo "=== dist/ contents ==="
+          ls -la dist/ 2>/dev/null || echo "dist/ does not exist"
+
       - name: Build distributions
         run: |
           python -m build
 
+      - name: List directory contents after build
+        run: |
+          echo "=== After build ==="
+          ls -la
+          echo "=== dist/ contents ==="
+          ls -la dist/
+
       - name: Check distributions
         run: |
+          echo "=== Running twine check ==="
           python -m twine check dist/*
+
+      - name: Inspect wheel metadata
+        run: |
+          echo "=== Wheel file contents ==="
+          ls -la dist/*.whl
+          echo "=== Checking METADATA in wheel ==="
+          python -c "
+import zipfile
+for whl in glob.glob('dist/*.whl'):
+    print(f'File: {whl}')
+    with zipfile.ZipFile(whl) as z:
+        meta = [f for f in z.namelist() if 'METADATA' in f][0]
+        print(z.read(meta).decode()[:400])
+"
+          import glob
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v1
