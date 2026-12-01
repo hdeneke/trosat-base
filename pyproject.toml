@@ -8,6 +8,54 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "trosat-base"
 dynamic = ["version"]
+description = "Base package of the TROPOS Satellite Tools, containing basic functionality for satellite data processing"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+authors = [
+    {name = "Hartwig Deneke", email = "deneke@tropos.de"}
+]
+maintainers = [
+    {name = "Hartwig Deneke", email = "deneke@tropos.de"}
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.20",
+    "netCDF4>=1.5",
+    "pandas>=1.3",
+    "pyproj>=3.0",
+    "requests>=2.25",
+    "addict>=2.4.0",
+    "toolz>=0.11.0",
+    "jsonpath-ng>=1.5.0",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=0.10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hdeneke/trosat-base"
+Documentation = "https://github.com/hdeneke/trosat-base#readme"
+Source = "https://github.com/hdeneke/trosat-base"
+Issues = "https://github.com/hdeneke/trosat-base/issues"
+Changelog = "https://github.com/hdeneke/trosat-base/blob/main/CHANGELOG.md"
+
+[project.scripts]
+trosat-strip-json = "trosat.cli:strip_json_main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -15,6 +63,7 @@ include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["trosat*"]
 
 [tool.setuptools_scm]
 version_file = "src/trosat/base/_version.py"
