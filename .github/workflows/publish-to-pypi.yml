@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write  # Write access to create releases
-  id-token: write  # Required for potential trusted publishing
 
 jobs:
   build-and-publish:
