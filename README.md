@@ -3,6 +3,7 @@
 [![PyPI Version](https://img.shields.io/pypi/v/trosat-base.svg)](https://pypi.org/project/trosat-base/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/trosat-base.svg)](https://pypi.org/project/trosat-base/)
 [![License](https://img.shields.io/pypi/l/trosat-base.svg)](https://github.com/hdeneke/trosat-base/blob/main/LICENSE.txt)
+[![Documentation Status](https://readthedocs.org/projects/trosat-base/badge/?version=latest)](https://trosat-base.readthedocs.io/)
 
 This is the base package of the TROPOS Satellite Tools, containing basic functionality
 required for the other TROSAT packages.
