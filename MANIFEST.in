@@ -9,5 +9,12 @@ include LICENSE.txt
 
 # Examples
 recursive-include examples *.py *.ipynb
-include versioneer.py
+
+# Documentation
+recursive-include docs *.rst *.txt *.md
+recursive-include docs/_build *
+recursive-include docs/_static *
+recursive-include docs/_templates *
+
+# Include version file
 include src/trosat/base/_version.py

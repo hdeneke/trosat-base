@@ -1,0 +1,488 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.cfconv &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../api/trosat.html">trosat package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../api/trosat.html#submodules">Submodules</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cfconv.html">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.sunpos.html">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">trosat.cfconv</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for trosat.cfconv</h1><div class="highlight"><pre>
+<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">netCDF4</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">nc</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">toolz</span><span class="w"> </span><span class="kn">import</span> <span class="n">dicttoolz</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">addict</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dict</span> <span class="k">as</span> <span class="n">aDict</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">numpy_ext</span> <span class="k">as</span> <span class="n">npx</span>
+
+<span class="n">lat_units</span> <span class="o">=</span> <span class="s2">"degree_north"</span>
+<span class="n">lon_units</span> <span class="o">=</span> <span class="s2">"degree_east"</span>
+
+<span class="c1"># Try to load jstylson, falling back to json</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">jstyleson</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">json</span>
+<span class="k">except</span><span class="p">:</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
+
+<div class="viewcode-block" id="val2type">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.val2type">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">val2type</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="n">ts</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Convert scalar value to numpy type based on ts</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    val : numeric</span>
+<span class="sd">        The value</span>
+<span class="sd">    ts : string</span>
+<span class="sd">        A string denoting type</span>
+<span class="sd">    '''</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">dtype</span><span class="p">(</span><span class="n">ts</span><span class="p">)</span><span class="o">.</span><span class="n">type</span><span class="p">(</span><span class="n">val</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="CfDict">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">CfDict</span><span class="p">(</span><span class="n">aDict</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Class for storing CF-data in dictionary,</span>
+<span class="sd">    based on AttrMap</span>
+<span class="sd">    (just adding a few convenience functions)</span>
+<span class="sd">    '''</span>
+<div class="viewcode-block" id="CfDict.setDim">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict.setDim">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">setDim</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">dimensions</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">n</span>
+        <span class="k">return</span></div>
+
+
+<div class="viewcode-block" id="CfDict.setCoord">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict.setCoord">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">setCoord</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">dimensions</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">variables</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">x</span>
+        <span class="k">return</span></div>
+
+
+<div class="viewcode-block" id="CfDict.setData">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict.setData">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">setData</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">variables</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">x</span>
+        <span class="k">return</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="get_cfattrs_astype">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_cfattrs_astype</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="n">dtype</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Convert type-specific CF variable attributes to given dtype</span>
+<span class="sd">    '''</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_mapfunc</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">dtype</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">''' local function to perform dtype mapping on dict items'''</span>
+        <span class="n">key</span><span class="p">,</span> <span class="n">val</span> <span class="o">=</span> <span class="n">item</span>
+        <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">"valid_min"</span><span class="p">,</span> <span class="s2">"valid_max"</span><span class="p">,</span> <span class="s2">"_FillValue"</span><span class="p">}:</span>
+            <span class="n">val</span> <span class="o">=</span> <span class="n">val2type</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="n">dtype</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">"valid_range"</span><span class="p">,</span> <span class="s2">"flag_masks"</span><span class="p">,</span> <span class="s2">"flag_values"</span><span class="p">}:</span>
+            <span class="n">val</span> <span class="o">=</span> <span class="p">[</span><span class="n">val2type</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">dtype</span><span class="p">)</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">val</span><span class="p">]</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">val</span><span class="p">)</span>
+    
+    <span class="n">f</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">item</span><span class="p">:</span> <span class="n">_mapfunc</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">dtype</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">dicttoolz</span><span class="o">.</span><span class="n">itemmap</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">attrs</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="read_cfjson">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.read_cfjson">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">read_cfjson</span><span class="p">(</span><span class="n">fname</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Read a CF-JSON like JSON file, see https://cf-json.org for info. </span>
+<span class="sd">    </span>
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    fname : str</span>
+<span class="sd">        The filename to read</span>
+<span class="sd">    </span>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    cfdict : dict-like</span>
+<span class="sd">        The CF conventions metadata, stored in a dictionary</span>
+<span class="sd">    '''</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>   
+        <span class="n">cf</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">object_pairs_hook</span><span class="o">=</span><span class="n">CfDict</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">cf</span><span class="o">.</span><span class="n">variables</span><span class="o">.</span><span class="n">values</span><span class="p">():</span>
+            <span class="k">if</span> <span class="s2">"type"</span> <span class="ow">in</span> <span class="n">v</span><span class="p">:</span> 
+                <span class="n">v</span><span class="o">.</span><span class="n">attributes</span> <span class="o">=</span> <span class="n">get_cfattrs_astype</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">attributes</span><span class="p">,</span> <span class="n">v</span><span class="o">.</span><span class="n">type</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">cf</span></div>
+
+
+
+<div class="viewcode-block" id="File">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">File</span><span class="p">(</span><span class="n">nc</span><span class="o">.</span><span class="n">Dataset</span><span class="p">):</span>
+
+<div class="viewcode-block" id="File.__init__">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Constructor for netcdf File</span>
+<span class="sd">        '''</span>
+        <span class="c1"># pop encoding argument from kwargs</span>
+        <span class="n">enc</span> <span class="o">=</span> <span class="n">kwargs</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s1">'encoding'</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="c1"># call nc.Dataset constructor</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="c1"># set default encoding for variables if specified</span>
+        <span class="k">if</span> <span class="n">enc</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">[</span><span class="s1">'encoding'</span><span class="p">]</span> <span class="o">=</span> <span class="n">enc</span>
+        <span class="k">return</span></div>
+
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__del__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Fix inheritance issue, see:</span>
+<span class="sd">        https://github.com/Unidata/netcdf4-python/issues/788</span>
+<span class="sd">        '''</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">isopen</span><span class="p">():</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+        <span class="k">return</span>
+
+<div class="viewcode-block" id="File.createDims">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File.createDims">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">createDims</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dims</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        create dimensions</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        dims : dict</span>
+<span class="sd">            A dict containing dimension names/size as key/value pairs</span>
+<span class="sd">        '''</span>
+        <span class="k">for</span> <span class="n">d</span><span class="p">,</span><span class="n">n</span> <span class="ow">in</span> <span class="n">dims</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">createDimension</span><span class="p">(</span><span class="n">d</span><span class="p">,</span><span class="n">n</span><span class="p">)</span>
+        <span class="k">return</span></div>
+
+
+<div class="viewcode-block" id="File.setGlobalAtts">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File.setGlobalAtts">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">setGlobalAtts</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">attdict</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Set global attributes</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        attdict : dict</span>
+<span class="sd">            A dict containing attributes as key/value pairs</span>
+<span class="sd">        '''</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">setncatts</span><span class="p">(</span><span class="n">attdict</span><span class="p">)</span>
+        <span class="k">return</span></div>
+
+
+<div class="viewcode-block" id="File.createVars">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File.createVars">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">createVars</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">vars_</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Create variable described by vars dictionary</span>
+<span class="sd">        '''</span>
+        <span class="k">for</span> <span class="n">vnam</span><span class="p">,</span><span class="n">var</span> <span class="ow">in</span> <span class="n">vars_</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="n">atts</span> <span class="o">=</span> <span class="n">var</span><span class="o">.</span><span class="n">attributes</span>
+            <span class="n">_fvalue</span> <span class="o">=</span> <span class="n">atts</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s1">'_FillValue'</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+            <span class="c1"># get properties for variable creation</span>
+            <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">'encoding'</span><span class="p">):</span>
+                <span class="n">kwargs</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">encoding</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">kwargs</span> <span class="o">=</span> <span class="p">{}</span>
+            <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">var</span><span class="p">,</span> <span class="s1">'encoding'</span><span class="p">):</span>
+                <span class="n">kwargs</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">var</span><span class="o">.</span><span class="n">encoding</span><span class="p">)</span>
+            <span class="c1"># create variable</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">createVariable</span><span class="p">(</span><span class="n">vnam</span><span class="p">,</span> <span class="n">var</span><span class="o">.</span><span class="n">type</span><span class="p">,</span> <span class="n">var</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">fill_value</span><span class="o">=</span><span class="n">_fvalue</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+            <span class="c1"># add attributes to variable</span>
+            <span class="bp">self</span><span class="p">[</span><span class="n">vnam</span><span class="p">]</span><span class="o">.</span><span class="n">setncatts</span><span class="p">(</span><span class="n">atts</span><span class="p">)</span>
+            <span class="c1"># set data if specified</span>
+            <span class="k">if</span> <span class="s1">'data'</span> <span class="ow">in</span> <span class="n">var</span><span class="p">:</span>
+                <span class="bp">self</span><span class="p">[</span><span class="n">vnam</span><span class="p">][:]</span> <span class="o">=</span> <span class="n">var</span><span class="o">.</span><span class="n">data</span>
+        <span class="k">return</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="create_file">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.create_file">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">create_file</span><span class="p">(</span> <span class="n">fname</span><span class="p">,</span> <span class="n">cfdict</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">dims</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">atts</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">vars_</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Create a CF-compliant netcdf file, either based on CF-JSON dictionary, or</span>
+<span class="sd">        dicts for specifying dimensions, global attributes and variables.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        fname : str</span>
+<span class="sd">            The filename</span>
+<span class="sd">        cfdict : dict or None</span>
+<span class="sd">            A dict following CF-JSON conventions.</span>
+<span class="sd">        dims : dict or None</span>
+<span class="sd">            A dict containing dimension names/size as key/value pairs. Used if cfdict is None.</span>
+<span class="sd">        atts : dict or None</span>
+<span class="sd">            A dict containing global attributes as key/value pairs. Used if cfdict is None.</span>
+<span class="sd">        vars_ : dict or None</span>
+<span class="sd">            A dict describing variables to create. Used if cfdict is None.</span>
+<span class="sd">        kwargs : dict</span>
+<span class="sd">            A dict with keyword arguments to be passed into cf.File.__init__</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        file : cfconv.File, a subclass of NetCDF4.Dataset</span>
+<span class="sd">             The created NetCDF file object</span>
+<span class="sd">        '''</span>
+
+        <span class="c1"># create file</span>
+        <span class="k">if</span> <span class="n">cfdict</span><span class="p">:</span>
+            <span class="k">if</span> <span class="s1">'encoding'</span> <span class="ow">in</span> <span class="n">cfdict</span><span class="p">:</span>
+                <span class="n">kwargs</span><span class="p">[</span><span class="s1">'encoding'</span><span class="p">]</span> <span class="o">=</span> <span class="n">cfdict</span><span class="o">.</span><span class="n">encoding</span>
+        <span class="n">f</span> <span class="o">=</span> <span class="n">File</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="c1"># set global attributes</span>
+        <span class="n">atts</span> <span class="o">=</span> <span class="n">cfdict</span><span class="o">.</span><span class="n">attributes</span> <span class="k">if</span> <span class="n">cfdict</span> <span class="k">else</span> <span class="n">atts</span>
+        <span class="k">if</span> <span class="n">atts</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">setGlobalAtts</span><span class="p">(</span><span class="n">atts</span><span class="p">)</span>
+        <span class="c1"># create dims</span>
+        <span class="n">dims</span> <span class="o">=</span> <span class="n">cfdict</span><span class="o">.</span><span class="n">dimensions</span> <span class="k">if</span> <span class="n">cfdict</span> <span class="k">else</span> <span class="n">dims</span>
+        <span class="k">if</span> <span class="n">dims</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">createDims</span><span class="p">(</span><span class="n">dims</span><span class="p">)</span>
+        <span class="c1"># create variables</span>
+        <span class="n">vars_</span> <span class="o">=</span> <span class="n">cfdict</span><span class="o">.</span><span class="n">variables</span> <span class="k">if</span> <span class="n">cfdict</span> <span class="k">else</span> <span class="n">vars_</span>
+        <span class="k">if</span> <span class="n">vars_</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">createVars</span><span class="p">(</span><span class="n">vars_</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">f</span></div>
+
+
+<div class="viewcode-block" id="get_coverage">
+<a class="viewcode-back" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_coverage">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_coverage</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">timevar</span><span class="o">=</span><span class="s2">"time"</span><span class="p">,</span> <span class="n">skipna</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    get ACCD coverage attributes for xr.Dataset</span>
+<span class="sd">    </span>
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ds : xr.Dataset</span>
+<span class="sd">        the dataset to use as basis</span>
+<span class="sd">    timevar : str, default="time"</span>
+<span class="sd">        the name of the time variable, or None, if time coverage should be skipped</span>
+<span class="sd">    return_json : bool, optional</span>
+<span class="sd">        return results as a json string</span>
+<span class="sd">    kwargs</span>
+<span class="sd">        further keyword arguments passed to json.dumps</span>
+<span class="sd">    </span>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    coverage : dict</span>
+<span class="sd">        dict with ACDD coverage attributes</span>
+<span class="sd">    '''</span>
+
+    <span class="c1"># calc. geospatial coverage</span>
+    <span class="n">lat_min</span><span class="p">,</span> <span class="n">lat_max</span> <span class="o">=</span> <span class="n">npx</span><span class="o">.</span><span class="n">minmax</span><span class="p">(</span><span class="n">ds</span><span class="p">[</span><span class="s2">"lat"</span><span class="p">],</span> <span class="n">skipna</span><span class="o">=</span><span class="n">skipna</span><span class="p">)</span>
+    <span class="n">lon_min</span><span class="p">,</span> <span class="n">lon_max</span> <span class="o">=</span> <span class="n">npx</span><span class="o">.</span><span class="n">minmax</span><span class="p">(</span><span class="n">ds</span><span class="p">[</span><span class="s2">"lon"</span><span class="p">],</span> <span class="n">skipna</span><span class="o">=</span><span class="n">skipna</span><span class="p">)</span>
+    <span class="n">cov</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"geospatial_lat_min"</span><span class="p">:</span> <span class="n">lat_min</span><span class="p">,</span>
+        <span class="s2">"geospatial_lat_max"</span><span class="p">:</span> <span class="n">lat_max</span><span class="p">,</span>
+        <span class="s2">"geospatial_lat_units"</span><span class="p">:</span> <span class="n">lat_units</span><span class="p">,</span>
+        <span class="s2">"geospatial_lon_min"</span><span class="p">:</span> <span class="n">lon_min</span><span class="p">,</span>
+        <span class="s2">"geospatial_lon_max"</span><span class="p">:</span> <span class="n">lon_max</span><span class="p">,</span>
+        <span class="s2">"geospatial_lon_units"</span><span class="p">:</span> <span class="n">lon_units</span><span class="p">,</span>
+    <span class="p">}</span>
+    
+    <span class="c1">#</span>
+    <span class="k">if</span> <span class="n">timevar</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">tarr</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[</span><span class="n">timevar</span><span class="p">]</span>
+        <span class="n">tstart</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">tarr</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">min</span><span class="p">())</span>
+        <span class="n">tend</span>   <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">tarr</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">max</span><span class="p">())</span>
+        <span class="n">tres</span>   <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_timedelta</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">tarr</span><span class="o">.</span><span class="n">values</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span>
+        <span class="n">cov</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
+            <span class="s2">"time_coverage_start"</span><span class="p">:</span> <span class="n">tstart</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+            <span class="s2">"time_coverage_end"</span><span class="p">:</span> <span class="n">tend</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+            <span class="s2">"time_coverage_duration"</span><span class="p">:</span> <span class="p">(</span><span class="n">tend</span><span class="o">-</span><span class="n">tstart</span><span class="p">)</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+            <span class="s2">"time_coverage_resolution"</span><span class="p">:</span> <span class="n">tres</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span>
+        <span class="p">})</span>
+    <span class="k">return</span> <span class="n">cov</span>    </div>
+
+
+
+
+    
+
+    
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

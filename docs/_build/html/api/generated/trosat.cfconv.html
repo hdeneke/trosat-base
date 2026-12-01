@@ -1,0 +1,372 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.cfconv &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="trosat.coord" href="trosat.coord.html" />
+    <link rel="prev" title="trosat.cds" href="trosat.cds.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="../trosat.html">trosat package</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../trosat.html#submodules">Submodules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.sunpos.html">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.sunpos.html#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../trosat.html">trosat package</a></li>
+      <li class="breadcrumb-item active">trosat.cfconv</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/api/generated/trosat.cfconv.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="module-trosat.cfconv">
+<span id="trosat-cfconv"></span><h1>trosat.cfconv<a class="headerlink" href="#module-trosat.cfconv" title="Link to this heading"></a></h1>
+<p class="rubric">Functions</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.cfconv.create_file" title="trosat.cfconv.create_file"><code class="xref py py-obj docutils literal notranslate"><span class="pre">create_file</span></code></a>(fname[, cfdict, dims, atts, vars_])</p></td>
+<td><p>Create a CF-compliant netcdf file, either based on CF-JSON dictionary, or dicts for specifying dimensions, global attributes and variables.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.cfconv.get_cfattrs_astype" title="trosat.cfconv.get_cfattrs_astype"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_cfattrs_astype</span></code></a>(attrs, dtype)</p></td>
+<td><p>Convert type-specific CF variable attributes to given dtype</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.cfconv.get_coverage" title="trosat.cfconv.get_coverage"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_coverage</span></code></a>(ds, *[, timevar, skipna])</p></td>
+<td><p>get ACCD coverage attributes for xr.Dataset</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.cfconv.read_cfjson" title="trosat.cfconv.read_cfjson"><code class="xref py py-obj docutils literal notranslate"><span class="pre">read_cfjson</span></code></a>(fname)</p></td>
+<td><p>Read a CF-JSON like JSON file, see <a class="reference external" href="https://cf-json.org">https://cf-json.org</a> for info.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.cfconv.val2type" title="trosat.cfconv.val2type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">val2type</span></code></a>(val, ts)</p></td>
+<td><p>Convert scalar value to numpy type based on ts</p></td>
+</tr>
+</tbody>
+</table>
+<p class="rubric">Classes</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.cfconv.CfDict" title="trosat.cfconv.CfDict"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CfDict</span></code></a>(*args, **kwargs)</p></td>
+<td><p>Class for storing CF-data in dictionary, based on AttrMap (just adding a few convenience functions)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.cfconv.File" title="trosat.cfconv.File"><code class="xref py py-obj docutils literal notranslate"><span class="pre">File</span></code></a>(*args, **kwargs)</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.cfconv.val2type">
+<span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">val2type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">val</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ts</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#val2type"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.val2type" title="Link to this definition"></a></dt>
+<dd><p>Convert scalar value to numpy type based on ts</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>val</strong> (<em>numeric</em>) – The value</p></li>
+<li><p><strong>ts</strong> (<em>string</em>) – A string denoting type</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="trosat.cfconv.CfDict">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">CfDict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#CfDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.CfDict" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></p>
+<p>Class for storing CF-data in dictionary,
+based on AttrMap
+(just adding a few convenience functions)</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.CfDict.setDim">
+<span class="sig-name descname"><span class="pre">setDim</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#CfDict.setDim"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.CfDict.setDim" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.CfDict.setCoord">
+<span class="sig-name descname"><span class="pre">setCoord</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#CfDict.setCoord"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.CfDict.setCoord" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.CfDict.setData">
+<span class="sig-name descname"><span class="pre">setData</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#CfDict.setData"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.CfDict.setData" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.cfconv.get_cfattrs_astype">
+<span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">get_cfattrs_astype</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">attrs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dtype</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#get_cfattrs_astype"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.get_cfattrs_astype" title="Link to this definition"></a></dt>
+<dd><p>Convert type-specific CF variable attributes to given dtype</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.cfconv.read_cfjson">
+<span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">read_cfjson</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fname</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#read_cfjson"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.read_cfjson" title="Link to this definition"></a></dt>
+<dd><p>Read a CF-JSON like JSON file, see <a class="reference external" href="https://cf-json.org">https://cf-json.org</a> for info.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>fname</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – The filename to read</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>cfdict</strong> – The CF conventions metadata, stored in a dictionary</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict-like</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="trosat.cfconv.File">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">File</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#File"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.File" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Dataset</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.File.__init__">
+<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#File.__init__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.File.__init__" title="Link to this definition"></a></dt>
+<dd><p>Constructor for netcdf File</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.File.createDims">
+<span class="sig-name descname"><span class="pre">createDims</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dims</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#File.createDims"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.File.createDims" title="Link to this definition"></a></dt>
+<dd><p>create dimensions</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>dims</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a>) – A dict containing dimension names/size as key/value pairs</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.File.setGlobalAtts">
+<span class="sig-name descname"><span class="pre">setGlobalAtts</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">attdict</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#File.setGlobalAtts"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.File.setGlobalAtts" title="Link to this definition"></a></dt>
+<dd><p>Set global attributes</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>attdict</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a>) – A dict containing attributes as key/value pairs</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="trosat.cfconv.File.createVars">
+<span class="sig-name descname"><span class="pre">createVars</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">vars_</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#File.createVars"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.File.createVars" title="Link to this definition"></a></dt>
+<dd><p>Create variable described by vars dictionary</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.cfconv.create_file">
+<span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">create_file</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cfdict</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dims</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">atts</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vars_</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#create_file"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.create_file" title="Link to this definition"></a></dt>
+<dd><p>Create a CF-compliant netcdf file, either based on CF-JSON dictionary, or
+dicts for specifying dimensions, global attributes and variables.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>fname</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – The filename</p></li>
+<li><p><strong>cfdict</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a><em> or </em><em>None</em>) – A dict following CF-JSON conventions.</p></li>
+<li><p><strong>dims</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a><em> or </em><em>None</em>) – A dict containing dimension names/size as key/value pairs. Used if cfdict is None.</p></li>
+<li><p><strong>atts</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a><em> or </em><em>None</em>) – A dict containing global attributes as key/value pairs. Used if cfdict is None.</p></li>
+<li><p><strong>vars</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a><em> or </em><em>None</em>) – A dict describing variables to create. Used if cfdict is None.</p></li>
+<li><p><strong>kwargs</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><em>dict</em></a>) – A dict with keyword arguments to be passed into cf.File.__init__</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>file</strong> – The created NetCDF file object</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#trosat.cfconv.File" title="trosat.cfconv.File">cfconv.File</a>, a subclass of NetCDF4.Dataset</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.cfconv.get_coverage">
+<span class="sig-prename descclassname"><span class="pre">trosat.cfconv.</span></span><span class="sig-name descname"><span class="pre">get_coverage</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ds</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">timevar</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'time'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">skipna</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/cfconv.html#get_coverage"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.cfconv.get_coverage" title="Link to this definition"></a></dt>
+<dd><p>get ACCD coverage attributes for xr.Dataset</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>ds</strong> (<em>xr.Dataset</em>) – the dataset to use as basis</p></li>
+<li><p><strong>timevar</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em>, </em><em>default=&quot;time&quot;</em>) – the name of the time variable, or None, if time coverage should be skipped</p></li>
+<li><p><strong>return_json</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a><em>, </em><em>optional</em>) – return results as a json string</p></li>
+<li><p><strong>kwargs</strong> – further keyword arguments passed to json.dumps</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>coverage</strong> – dict with ACDD coverage attributes</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)">dict</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="trosat.cds.html" class="btn btn-neutral float-left" title="trosat.cds" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="trosat.coord.html" class="btn btn-neutral float-right" title="trosat.coord" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

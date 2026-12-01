@@ -1,0 +1,689 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.sunpos &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../api/trosat.html">trosat package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../api/trosat.html#submodules">Submodules</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cfconv.html">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.sunpos.html">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">trosat.sunpos</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for trosat.sunpos</h1><div class="highlight"><pre>
+<span></span><span class="c1"># -*- coding: utf-8 -*-</span>
+<span class="c1">#</span>
+<span class="c1"># sunpos.py is free software; you can redistribute it and/or modify</span>
+<span class="c1"># it under the terms of the GNU General Public License as published by</span>
+<span class="c1"># the Free Software Foundation; either version 3 of the License, or</span>
+<span class="c1"># (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1"># This program is distributed in the hope that it will be useful,</span>
+<span class="c1"># but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1"># MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1"># GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1"># You should have received a copy of the GNU General Public License</span>
+<span class="c1"># along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.</span>
+<span class="c1">#</span>
+<span class="c1"># Authors/Copyright(2012-2020):</span>
+<span class="c1"># -Hartwig Deneke (deneke@tropos.de)</span>
+<span class="c1"># -Jonas Witthuhn (witthuhn@tropos.de)</span>
+
+<span class="sd">'''</span>
+<span class="sd">sunpos.py contains functions for calculation of the sun position, based on an </span>
+<span class="sd">algorithm from the Astronomical Alamanac. This algorithm was compared in </span>
+<span class="sd">Michalsky (1988a,1988b) with other approximate formulae and was found to be </span>
+<span class="sd">the most accurate. It is therefore recommended by the WMO Guide to </span>
+<span class="sd">Meteorological Instruments and Methods of Observations for practical </span>
+<span class="sd">application.</span>
+
+<span class="sd">References</span>
+<span class="sd">----------</span>
+<span class="sd">.. [1] United States Naval Observatory, 1993: The Astronomical Almanac, </span>
+<span class="sd">       Nautical Almanac Office, Washington DC.</span>
+<span class="sd">.. [2] Michalsky, J.J., 1988a: The astronomical almanac’s algorithm for </span>
+<span class="sd">       approximate solar position (1950–2050).</span>
+<span class="sd">.. [3] Michalsky, J.J., 1988b: Errata. The astronomical almanac’s algorithm </span>
+<span class="sd">       for approximate solar position (1950–2050).</span>
+<span class="sd">.. [4] World Meteorological Organization, 2014: Guide to Meteorological </span>
+<span class="sd">       Instruments and Methods of Observation. Geneva, Switzerland, World </span>
+<span class="sd">       Meteorological Organization, 1128p. (WMO-No.8, 2014).</span>
+<span class="sd">'''</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">enum</span><span class="w"> </span><span class="kn">import</span> <span class="n">IntEnum</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">datetime</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="kn">import</span> <span class="n">sin</span><span class="p">,</span> <span class="n">cos</span><span class="p">,</span> <span class="n">arctan2</span><span class="p">,</span> <span class="n">arcsin</span><span class="p">,</span> <span class="n">arccos</span><span class="p">,</span> <span class="n">deg2rad</span><span class="p">,</span> <span class="n">rad2deg</span><span class="p">,</span> <span class="n">pi</span>
+
+<span class="c1"># constant definitions</span>
+<span class="n">EPOCH_JD2000_0</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">datetime64</span><span class="p">(</span><span class="s1">'2000-01-01T12:00'</span><span class="p">)</span>
+<span class="n">ONE_DAY</span>        <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">timedelta64</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="s1">'D'</span><span class="p">)</span>
+
+<span class="c1"># define units enum</span>
+<div class="viewcode-block" id="units">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.units">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">units</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">):</span>
+    <span class="n">DEGREES</span> <span class="o">=</span> <span class="n">DEG</span> <span class="o">=</span> <span class="n">D</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="n">RADIANS</span> <span class="o">=</span> <span class="n">RAD</span> <span class="o">=</span> <span class="n">R</span> <span class="o">=</span> <span class="mi">2</span>
+    <span class="n">HOURS</span>   <span class="o">=</span> <span class="n">HR</span>  <span class="o">=</span> <span class="n">H</span> <span class="o">=</span> <span class="mi">3</span></div>
+
+
+<span class="c1"># add units to package namespace, based on example from the </span>
+<span class="c1"># Python re package</span>
+<span class="nb">globals</span><span class="p">()</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">units</span><span class="o">.</span><span class="n">__members__</span><span class="p">)</span>
+
+<span class="c1"># Function definitions</span>
+<div class="viewcode-block" id="sincos">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sincos">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">sincos</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Evaluate sin/cos simultaneously</span>
+<span class="sd">    '''</span>
+    <span class="k">return</span> <span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">),</span><span class="n">cos</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="to_units">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_units">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">to_units</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">from_units</span><span class="p">,</span> <span class="n">to_units</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Convert between hours, degrees and radians</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    x : float or ndarray of float</span>
+<span class="sd">       The value to convert</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    x : float or ndarray of float</span>
+<span class="sd">        x, given in the specified units</span>
+<span class="sd">    '''</span>
+
+    <span class="n">mapfun</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="p">(</span><span class="n">DEG</span><span class="p">,</span><span class="n">RAD</span><span class="p">)</span> <span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">deg2rad</span><span class="p">,</span>          <span class="p">(</span><span class="n">DEG</span><span class="p">,</span><span class="n">HR</span><span class="p">)</span>  <span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">/</span><span class="mf">15.0</span><span class="p">,</span>
+        <span class="p">(</span><span class="n">RAD</span><span class="p">,</span><span class="n">DEG</span><span class="p">)</span> <span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">rad2deg</span><span class="p">,</span>          <span class="p">(</span><span class="n">RAD</span><span class="p">,</span><span class="n">HR</span><span class="p">)</span>  <span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">*</span><span class="mi">12</span><span class="o">/</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span>
+        <span class="p">(</span><span class="n">HR</span><span class="p">,</span><span class="n">DEG</span><span class="p">)</span>  <span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">*</span><span class="mf">15.0</span><span class="p">,</span>    <span class="p">(</span><span class="n">HR</span><span class="p">,</span><span class="n">RAD</span><span class="p">)</span>  <span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">/</span><span class="mi">12</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span>
+    <span class="p">}</span>
+    <span class="k">try</span><span class="p">:</span> 
+        <span class="n">from_units</span> <span class="o">=</span> <span class="n">from_units</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">from_units</span><span class="p">,</span><span class="nb">str</span><span class="p">)</span> <span class="k">else</span> <span class="n">units</span><span class="o">.</span><span class="n">__members__</span><span class="p">[</span><span class="n">from_units</span><span class="o">.</span><span class="n">upper</span><span class="p">()]</span>
+        <span class="n">to_units</span> <span class="o">=</span> <span class="n">to_units</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">to_units</span><span class="p">,</span><span class="nb">str</span><span class="p">)</span> <span class="k">else</span> <span class="n">units</span><span class="o">.</span><span class="n">__members__</span><span class="p">[</span><span class="n">to_units</span><span class="o">.</span><span class="n">upper</span><span class="p">()]</span>
+    <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"Invalid type for units argument"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="k">if</span> <span class="n">from_units</span><span class="o">==</span><span class="n">to_units</span> <span class="k">else</span> <span class="n">mapfun</span><span class="p">[(</span><span class="n">from_units</span><span class="p">,</span> <span class="n">to_units</span><span class="p">)](</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="to_julday">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_julday">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">epoch</span><span class="o">=</span><span class="n">EPOCH_JD2000_0</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Convert various representations of time to Julian date,</span>
+<span class="sd">    including ndarrays, lists or scalars of datetime and datetime64</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        A representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    epoch : np.datetime64, default JD2000.0</span>
+<span class="sd">        The epoch to use for the calculation</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    time : float or ndarray of float</span>
+<span class="sd">        The fractional number of days since the epoch</span>
+<span class="sd">    '''</span>
+
+    <span class="c1"># function-local imports</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span><span class="p">,</span> <span class="n">Iterable</span>
+
+    <span class="c1"># 1. handle scalar types</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">floating</span><span class="p">,</span><span class="nb">float</span><span class="p">)):</span>
+        <span class="c1"># already a float, return as is</span>
+        <span class="k">return</span> <span class="n">time</span>
+    <span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">):</span>
+        <span class="c1"># datetime.datetime</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">time</span><span class="o">-</span><span class="n">epoch</span><span class="o">.</span><span class="n">item</span><span class="p">())</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span><span class="o">/</span><span class="mf">86400.0</span>
+    <span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">datetime64</span><span class="p">):</span>
+        <span class="c1"># np.datetime64</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">time</span><span class="o">-</span><span class="n">epoch</span><span class="p">)</span><span class="o">/</span><span class="n">ONE_DAY</span>
+    <span class="c1"># 2. convert Iterables/Sequences to ndarray</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="p">(</span><span class="n">Iterable</span><span class="p">,</span><span class="n">Sequence</span><span class="p">)):</span>
+        <span class="n">time</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="c1"># 3. handle ndarrays of different dtypes of ndarray</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">):</span>
+        <span class="n">k</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">kind</span>
+        <span class="k">if</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">typecodes</span><span class="p">[</span><span class="s1">'Float'</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="n">time</span>
+        <span class="k">elif</span> <span class="n">k</span><span class="o">==</span><span class="s1">'O'</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">(</span><span class="n">time</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">'M8'</span><span class="p">)</span><span class="o">-</span><span class="n">epoch</span><span class="p">)</span><span class="o">/</span><span class="n">ONE_DAY</span>
+        <span class="k">elif</span> <span class="n">k</span><span class="o">==</span><span class="s1">'M'</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">(</span><span class="n">time</span><span class="o">-</span><span class="n">epoch</span><span class="p">)</span><span class="o">/</span><span class="n">ONE_DAY</span>
+    <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Type of time argument not supported'</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ecliptic_longitude">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.ecliptic_longitude">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">ecliptic_longitude</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">DEG</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the ecliptic longitude</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    l : float or ndarray of float</span>
+<span class="sd">        The ecliptic longitude</span>
+<span class="sd">    '''</span>
+
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="mf">280.460</span> <span class="o">+</span> <span class="mf">0.9856474</span><span class="o">*</span><span class="n">jd</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">deg2rad</span><span class="p">(</span><span class="mf">357.528</span> <span class="o">+</span> <span class="mf">0.9856003</span><span class="o">*</span><span class="n">jd</span><span class="p">)</span>
+    <span class="n">l</span> <span class="o">=</span> <span class="n">L</span> <span class="o">+</span> <span class="mf">1.915</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="n">g</span><span class="p">)</span><span class="o">+</span><span class="mf">0.020</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="mf">2.0</span><span class="o">*</span><span class="n">g</span><span class="p">)</span>
+    <span class="n">l</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="mf">360.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">to_units</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">DEG</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span> <span class="k">if</span> <span class="n">units</span><span class="o">!=</span><span class="n">DEG</span> <span class="k">else</span> <span class="n">l</span></div>
+
+
+
+<div class="viewcode-block" id="obliquity_of_ecliptic">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">obliquity_of_ecliptic</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">DEG</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the obliquity of the ecliptic</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ep : float or ndarray of float</span>
+<span class="sd">        The obliquity of the ecliptic</span>
+<span class="sd">    '''</span>
+
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">ep</span> <span class="o">=</span> <span class="mf">23.439</span> <span class="o">-</span> <span class="mf">0.0000004</span><span class="o">*</span><span class="n">jd</span>
+    <span class="k">return</span> <span class="n">to_units</span><span class="p">(</span><span class="n">ep</span><span class="p">,</span> <span class="n">DEG</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span> <span class="k">if</span> <span class="n">units</span><span class="o">!=</span><span class="n">DEG</span> <span class="k">else</span> <span class="n">ep</span></div>
+
+
+
+<div class="viewcode-block" id="right_ascension">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.right_ascension">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">right_ascension</span><span class="p">(</span><span class="n">time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">ep</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the right ascension of the sun</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64, or None</span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    l : None, or float or ndarray of float</span>
+<span class="sd">       The ecliptic longitude, in degrees. If None, it is calculated from time</span>
+<span class="sd">    ep : None, or float or ndarray of float</span>
+<span class="sd">       The obliquity of the ecliptic, in degrees. If None, it is calculated from time</span>
+<span class="sd">    units : units, int or str, default DEGREES</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ra : float or ndarray of float</span>
+<span class="sd">        The right ascension</span>
+<span class="sd">    '''</span>
+    
+    <span class="k">if</span> <span class="n">time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="c1"># calc. if time is given as argument</span>
+        <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+        <span class="n">l</span> <span class="o">=</span> <span class="n">ecliptic_longitude</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">)</span>
+        <span class="n">cos_ep</span> <span class="o">=</span> <span class="n">cos</span><span class="p">(</span><span class="n">obliquity_of_ecliptic</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">l</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">ep</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">'time is None, so l and ep needed as arguments'</span><span class="p">)</span>
+        <span class="n">l</span> <span class="o">=</span> <span class="n">deg2rad</span><span class="p">(</span><span class="n">l</span><span class="p">)</span>
+        <span class="n">cos_ep</span> <span class="o">=</span> <span class="n">cos</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">deg2rad</span><span class="p">(</span><span class="n">ep</span><span class="p">))</span>
+    <span class="c1"># ensure ecliptic longitude lies within [-np.pi,np.pi]</span>
+    <span class="n">l</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">l</span><span class="o">+</span><span class="n">pi</span><span class="p">,</span> <span class="mf">2.0</span><span class="o">*</span><span class="n">pi</span><span class="p">)</span><span class="o">-</span><span class="n">pi</span>
+    <span class="c1"># use arctan2 for determining RA over [-pi,pi] range, instead of </span>
+    <span class="c1"># manually assigning quadrants as done in sunae.f</span>
+    <span class="n">ra</span> <span class="o">=</span> <span class="n">arctan2</span><span class="p">(</span><span class="n">cos_ep</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="n">l</span><span class="p">),</span><span class="n">cos</span><span class="p">(</span><span class="n">l</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">ra</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">RAD</span> <span class="k">else</span> <span class="n">to_units</span><span class="p">(</span><span class="n">ra</span><span class="p">,</span> <span class="n">RAD</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="declination">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.declination">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">declination</span><span class="p">(</span><span class="n">time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">ep</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the declination of the sun</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    l : None, or float or ndarray of float</span>
+<span class="sd">       The ecliptic longitude, in degrees. If None, it is calculated from time</span>
+<span class="sd">    ep : None, or float or ndarray of float</span>
+<span class="sd">       The obliquity of the ecliptic, in degrees. If None, it is calculated from time</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    l : float or ndarray of float</span>
+<span class="sd">        The ecliptic longitude</span>
+<span class="sd">    '''</span>
+
+    <span class="k">if</span> <span class="n">time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="c1"># calc. jd, l and ep if time is given as argument</span>
+        <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+        <span class="n">l</span> <span class="o">=</span> <span class="n">ecliptic_longitude</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">)</span>
+        <span class="n">sin_ep</span> <span class="o">=</span> <span class="n">sin</span><span class="p">(</span><span class="n">obliquity_of_ecliptic</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">l</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">ep</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">'time is None, so l and ep needed as arguments'</span><span class="p">)</span>
+        <span class="n">l</span> <span class="o">=</span> <span class="n">deg2rad</span><span class="p">(</span><span class="n">l</span><span class="p">)</span>
+        <span class="n">sin_ep</span> <span class="o">=</span> <span class="n">sin</span><span class="p">(</span><span class="n">deg2rad</span><span class="p">(</span><span class="n">ep</span><span class="p">))</span>
+    <span class="n">dec</span> <span class="o">=</span> <span class="n">arcsin</span><span class="p">(</span><span class="n">sin_ep</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="n">l</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">dec</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">RAD</span> <span class="k">else</span> <span class="n">to_units</span><span class="p">(</span><span class="n">dec</span><span class="p">,</span> <span class="n">RAD</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="celestial_coordinates">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.celestial_coordinates">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">celestial_coordinates</span><span class="p">(</span><span class="n">time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the celestial coordinates of the sun (declination and right ascension)</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return values</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    dec, ra : tuple of float or ndarrays of float</span>
+<span class="sd">        The declination and right ascension</span>
+<span class="sd">    '''</span>
+    
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">l</span> <span class="o">=</span> <span class="n">ecliptic_longitude</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">)</span>
+    <span class="n">sin_ep</span><span class="p">,</span><span class="n">cos_ep</span> <span class="o">=</span> <span class="n">sincos</span><span class="p">(</span><span class="n">obliquity_of_ecliptic</span><span class="p">(</span><span class="n">jd</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">))</span>
+    <span class="n">l</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">l</span><span class="o">+</span><span class="n">pi</span><span class="p">,</span> <span class="mf">2.0</span><span class="o">*</span><span class="n">pi</span><span class="p">)</span><span class="o">-</span><span class="n">pi</span>
+    <span class="n">dec</span> <span class="o">=</span> <span class="n">arcsin</span><span class="p">(</span><span class="n">sin_ep</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="n">l</span><span class="p">))</span>
+    <span class="n">ra</span> <span class="o">=</span> <span class="n">arctan2</span><span class="p">(</span><span class="n">cos_ep</span><span class="o">*</span><span class="n">sin</span><span class="p">(</span><span class="n">l</span><span class="p">),</span><span class="n">cos</span><span class="p">(</span><span class="n">l</span><span class="p">))</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">dec</span><span class="p">,</span><span class="n">ra</span><span class="p">)</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">RAD</span> <span class="k">else</span> <span class="p">(</span><span class="n">to_units</span><span class="p">(</span><span class="n">dec</span><span class="p">,</span> <span class="n">RAD</span><span class="p">,</span> <span class="n">units</span><span class="p">),</span><span class="n">to_units</span><span class="p">(</span><span class="n">ra</span><span class="p">,</span> <span class="n">RAD</span><span class="p">,</span> <span class="n">units</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="mean_sidereal_time">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.mean_sidereal_time">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">mean_sidereal_time</span><span class="p">(</span><span class="n">time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">lon</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate either Greenwich or local sidereal time</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    lon : float or array of float, default None</span>
+<span class="sd">        The longitude in degrees, for calculation of LMST. If None, GMST is returned</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    gmst or lmst: float or ndarray of float</span>
+<span class="sd">        Greenwich or local sidereal time</span>
+<span class="sd">    '''</span>
+
+    <span class="c1"># get Julian date</span>
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="c1"># get fractional hour</span>
+    <span class="c1"># calc. based on CIMO Guide 2014, Ch.7, p.267</span>
+    <span class="n">hh</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">jd</span><span class="o">-</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">1.0</span><span class="p">)</span><span class="o">*</span><span class="mf">24.0</span>
+    <span class="n">gmst</span> <span class="o">=</span> <span class="mf">6.697375</span> <span class="o">+</span> <span class="mf">0.0657098242</span><span class="o">*</span><span class="n">jd</span> <span class="o">+</span> <span class="n">hh</span>
+    <span class="c1"># calcualate local sidereal time if lon is given</span>
+    <span class="n">mst</span> <span class="o">=</span> <span class="n">gmst</span><span class="o">+</span><span class="n">lon</span><span class="o">/</span><span class="mf">15.0</span> <span class="k">if</span> <span class="n">lon</span> <span class="k">else</span> <span class="n">gmst</span>
+    <span class="c1"># limit to [0-24[ range</span>
+    <span class="n">mst</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">mst</span><span class="p">,</span><span class="mf">24.0</span><span class="p">)</span>
+    <span class="c1"># return desired units</span>
+    <span class="k">return</span> <span class="n">mst</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">HR</span> <span class="k">else</span> <span class="n">to_units</span><span class="p">(</span><span class="n">mst</span><span class="p">,</span> <span class="n">HR</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="equation_of_time">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.equation_of_time">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">equation_of_time</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">):</span>
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="mf">280.460</span> <span class="o">+</span> <span class="mf">0.9856474</span><span class="o">*</span><span class="n">jd</span><span class="p">,</span><span class="mf">360.0</span><span class="p">)</span>
+    <span class="n">ra</span> <span class="o">=</span> <span class="n">right_ascension</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">DEG</span><span class="p">)</span>
+    <span class="n">eot</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">L</span><span class="o">-</span><span class="n">ra</span><span class="o">+</span><span class="mf">180.0</span><span class="p">,</span><span class="mf">360.0</span><span class="p">)</span><span class="o">-</span><span class="mf">180.0</span>
+    <span class="k">return</span> <span class="n">eot</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">DEG</span> <span class="k">else</span> <span class="n">to_units</span><span class="p">(</span><span class="n">eot</span><span class="p">,</span> <span class="n">DEG</span><span class="p">,</span> <span class="n">units</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="apparent_time">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.apparent_time">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">apparent_time</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">lon</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate either Greenwich or local apparent time</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    lon : float or array of float, default None</span>
+<span class="sd">        The longitude in degrees, for calculation of LMST. If None, GMST is returned</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    gat or lat: float or ndarray of float</span>
+<span class="sd">        Greenwich or local apparent time</span>
+<span class="sd">    '''</span>
+    <span class="n">eot</span> <span class="o">=</span> <span class="n">equation_of_time</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">)</span>
+    <span class="k">return</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="hour_angle">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.hour_angle">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">hour_angle</span><span class="p">(</span><span class="n">time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">lon</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mst</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">ra</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the Greenwich or local hour angle</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    lon : float or array of float, default None</span>
+<span class="sd">        The longitude in degrees, for calculation of the local hour angle. If None, </span>
+<span class="sd">        the Greenwich hour angle is returned</span>
+<span class="sd">    mst : None, or float or ndarray of float</span>
+<span class="sd">        The mean sideral time. If None, it is calculated internally.</span>
+<span class="sd">    ra : None, or float or ndarray of float</span>
+<span class="sd">        The right ascension. If None, it is calculated internally.</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ha: float or ndarray of float</span>
+<span class="sd">        The Greenwich or local hour angle</span>
+<span class="sd">    '''</span>
+
+    <span class="k">if</span> <span class="n">time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">mst</span> <span class="o">=</span> <span class="n">mean_sidereal_time</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">lon</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">)</span>
+        <span class="n">ra</span> <span class="o">=</span> <span class="n">right_ascension</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">HR</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">ra</span> <span class="o">=</span> <span class="n">to_units</span><span class="p">(</span><span class="n">ra</span><span class="p">,</span> <span class="n">RAD</span><span class="p">,</span> <span class="n">HR</span><span class="p">)</span>
+    <span class="c1"># ensure that ha lies in range [-12,12]</span>
+    <span class="n">ha</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">((</span><span class="n">mst</span><span class="o">-</span><span class="n">ra</span><span class="p">)</span><span class="o">+</span><span class="mf">12.0</span><span class="p">,</span> <span class="mf">24.0</span><span class="p">)</span><span class="o">-</span><span class="mf">12.0</span>
+    <span class="c1"># Return ha with chosen units</span>
+    <span class="k">return</span> <span class="n">ha</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">HR</span> <span class="k">else</span> <span class="n">to_units</span><span class="p">(</span><span class="n">ha</span><span class="p">,</span> <span class="n">HR</span><span class="p">,</span> <span class="n">DEG</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="sun_angles">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sun_angles">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">sun_angles</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">lat</span><span class="p">,</span> <span class="n">lon</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">DEG</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the sun angles</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+<span class="sd">    lat : float or array of float, default None</span>
+<span class="sd">        The latitude in degrees for the calculation</span>
+<span class="sd">    lon : float or array of float, default None</span>
+<span class="sd">        The latitude in degrees for the calculation</span>
+<span class="sd">    units : units, int or str</span>
+<span class="sd">        Units of the return value</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    szen,sazi: tuple of floats or ndarrays of float</span>
+<span class="sd">        The solar zenith and azimuth angle</span>
+<span class="sd">    '''</span>
+  
+    <span class="c1"># Calculate Greenwich mean sidereal time</span>
+    <span class="n">gmst</span> <span class="o">=</span> <span class="n">mean_sidereal_time</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">)</span>
+
+    <span class="c1"># Calculate declination/right ascension</span>
+    <span class="n">dec</span><span class="p">,</span><span class="n">ra</span> <span class="o">=</span> <span class="n">celestial_coordinates</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">units</span><span class="o">=</span><span class="n">RAD</span><span class="p">)</span>
+
+    <span class="c1"># Calc. sin/cos of lat/lon/dec</span>
+    <span class="n">sin_lat</span><span class="p">,</span> <span class="n">cos_lat</span> <span class="o">=</span> <span class="n">sincos</span><span class="p">(</span><span class="n">deg2rad</span><span class="p">(</span><span class="n">lat</span><span class="p">))</span>
+    <span class="n">sin_lon</span><span class="p">,</span> <span class="n">cos_lon</span> <span class="o">=</span> <span class="n">sincos</span><span class="p">(</span><span class="n">deg2rad</span><span class="p">(</span><span class="n">lon</span><span class="p">))</span>
+    <span class="n">sin_dec</span><span class="p">,</span> <span class="n">cos_dec</span> <span class="o">=</span> <span class="n">sincos</span><span class="p">(</span><span class="n">dec</span><span class="p">)</span>
+
+    <span class="c1"># Calc. Greenwich hour angle</span>
+    <span class="n">gha</span> <span class="o">=</span> <span class="n">gmst</span><span class="o">-</span><span class="n">ra</span>
+
+    <span class="c1"># Calc. sin/cos of local hour angle</span>
+    <span class="c1"># NB: split time/space dims in evaluation of trig. functions, to </span>
+    <span class="c1"># enable efficient broadcasting</span>
+    <span class="p">(</span><span class="n">sin_gha</span><span class="p">,</span><span class="n">cos_gha</span><span class="p">)</span> <span class="o">=</span> <span class="n">sincos</span><span class="p">(</span><span class="n">gha</span><span class="p">)</span>
+    <span class="n">sin_ha</span> <span class="o">=</span> <span class="n">sin_gha</span><span class="o">*</span><span class="n">cos_lon</span> <span class="o">+</span> <span class="n">cos_gha</span><span class="o">*</span><span class="n">sin_lon</span>
+    <span class="n">cos_ha</span> <span class="o">=</span> <span class="n">cos_gha</span><span class="o">*</span><span class="n">cos_lon</span> <span class="o">-</span> <span class="n">sin_gha</span><span class="o">*</span><span class="n">sin_lon</span>
+
+    <span class="c1"># Calculate cosine of solar zenith angle</span>
+    <span class="n">mu0</span> <span class="o">=</span> <span class="n">sin_dec</span><span class="o">*</span><span class="n">sin_lat</span> <span class="o">+</span> <span class="n">cos_dec</span><span class="o">*</span><span class="n">cos_lat</span><span class="o">*</span><span class="n">cos_ha</span>
+    <span class="n">zen</span> <span class="o">=</span> <span class="n">arccos</span><span class="p">(</span><span class="n">mu0</span><span class="p">)</span>
+
+    <span class="c1"># Calculate solar azimuth angle</span>
+    <span class="n">sin_azi</span> <span class="o">=</span> <span class="o">-</span><span class="n">cos_dec</span><span class="o">*</span><span class="n">sin_ha</span>                  <span class="c1"># skip divide by cos_el </span>
+    <span class="n">cos_azi</span> <span class="o">=</span> <span class="p">(</span><span class="n">sin_dec</span><span class="o">-</span><span class="n">mu0</span><span class="o">*</span><span class="n">sin_lat</span><span class="p">)</span><span class="o">/</span><span class="n">cos_lat</span>
+    <span class="n">azi</span> <span class="o">=</span> <span class="n">arctan2</span><span class="p">(</span><span class="n">sin_azi</span><span class="p">,</span><span class="n">cos_azi</span><span class="p">)</span>
+
+    <span class="c1"># constrain azi range to  [0-2*pi]</span>
+    <span class="n">azi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remainder</span><span class="p">(</span><span class="n">azi</span><span class="p">,</span><span class="mf">2.0</span><span class="o">*</span><span class="n">pi</span><span class="p">)</span>
+    <span class="c1"># return values in requested units</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">zen</span><span class="p">,</span><span class="n">azi</span><span class="p">)</span> <span class="k">if</span> <span class="n">units</span><span class="o">==</span><span class="n">RAD</span> <span class="k">else</span> <span class="p">(</span><span class="n">to_units</span><span class="p">(</span><span class="n">zen</span><span class="p">,</span><span class="n">RAD</span><span class="p">,</span><span class="n">units</span><span class="p">),</span><span class="n">to_units</span><span class="p">(</span><span class="n">azi</span><span class="p">,</span><span class="n">RAD</span><span class="p">,</span><span class="n">units</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="earth_sun_distance">
+<a class="viewcode-back" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.earth_sun_distance">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">earth_sun_distance</span><span class="p">(</span><span class="n">time</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the earth sun distance</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : list, ndarray, or scalar of type float, datetime or datetime64 </span>
+<span class="sd">        Representation of time. If float, interpreted as Julian date.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    esd: float or ndarray of float</span>
+<span class="sd">        The earth-sun distance, in Astronomical units</span>
+<span class="sd">    '''</span>
+    <span class="n">jd</span> <span class="o">=</span> <span class="n">to_julday</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">deg2rad</span><span class="p">(</span><span class="mf">357.528</span> <span class="o">+</span> <span class="mf">0.9856003</span><span class="o">*</span><span class="n">jd</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mf">1.00014</span><span class="o">-</span><span class="mf">0.01671</span><span class="o">*</span><span class="n">cos</span><span class="p">(</span><span class="n">g</span><span class="p">)</span><span class="o">+</span><span class="mf">0.00014</span><span class="o">*</span><span class="n">cos</span><span class="p">(</span><span class="mf">2.0</span><span class="o">*</span><span class="n">g</span><span class="p">)</span></div>
+
+
+
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

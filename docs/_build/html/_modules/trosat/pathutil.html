@@ -1,0 +1,489 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.pathutil &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../api/trosat.html">trosat package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../api/trosat.html#submodules">Submodules</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cfconv.html">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.sunpos.html">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">trosat.pathutil</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for trosat.pathutil</h1><div class="highlight"><pre>
+<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">string</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pathlib</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sys</span><span class="w"> </span><span class="kn">import</span> <span class="n">maxsize</span> <span class="k">as</span> <span class="n">maxint</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">ChainMap</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Mapping</span> <span class="k">as</span> <span class="n">AbcMapping</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">lru_cache</span>
+
+<span class="c1"># import cached_property</span>
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="c1"># first, try to import cached_property from functools</span>
+    <span class="c1"># (available only in Python 3.8 and above)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">cached_property</span>
+        <span class="k">break</span>
+    <span class="k">except</span> <span class="ne">ImportError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="c1"># second, try to import cached_property from cached_property package</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">cached_property</span><span class="w"> </span><span class="kn">import</span> <span class="n">cached_property</span>
+        <span class="k">break</span>
+    <span class="k">except</span> <span class="ne">ImportError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="c1"># finally, define to be identical to property</span>
+    <span class="n">cached_property</span> <span class="o">=</span> <span class="nb">property</span>
+    <span class="k">break</span>
+
+<span class="n">_regex_var</span> <span class="o">=</span>  <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'\$(\{)?(\w+)(?(1)\})'</span><span class="p">,</span><span class="n">re</span><span class="o">.</span><span class="n">ASCII</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="expandvars">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandvars">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">expandvars</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">env</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Expand environment variables in string.</span>
+<span class="sd">    '''</span>
+    <span class="k">return</span> <span class="n">_regex_var</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="k">lambda</span> <span class="n">m</span><span class="p">:</span> <span class="n">env</span><span class="p">[</span><span class="n">m</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span> <span class="k">if</span> <span class="n">m</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="ow">in</span> <span class="n">env</span> <span class="k">else</span> <span class="n">m</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">s</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="expandpath">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandpath">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">expandpath</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">user</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="nb">vars</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">env</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Perform path expansion</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    user: bool</span>
+<span class="sd">        perform user-name related path expansion</span>
+<span class="sd">    vars: bool</span>
+<span class="sd">        perform environment variable path expansion</span>
+<span class="sd">    </span>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    path : str</span>
+<span class="sd">        the expanded path</span>
+<span class="sd">    '''</span>
+
+    <span class="n">p</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">expanduser</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">if</span> <span class="n">user</span> <span class="k">else</span> <span class="n">p</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">expandvars</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">if</span> <span class="nb">vars</span> <span class="k">else</span> <span class="n">p</span>
+    <span class="k">return</span> <span class="n">p</span></div>
+
+
+
+
+<div class="viewcode-block" id="PathFormatter">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">PathFormatter</span><span class="p">(</span><span class="n">string</span><span class="o">.</span><span class="n">Formatter</span><span class="p">):</span>
+    
+    <span class="c1"># custom conversion characters</span>
+    <span class="n">conv_map</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s1">'l'</span> <span class="p">:</span> <span class="nb">str</span><span class="o">.</span><span class="n">lower</span><span class="p">,</span>         <span class="c1"># lower-case conversion char</span>
+        <span class="s1">'u'</span> <span class="p">:</span> <span class="nb">str</span><span class="o">.</span><span class="n">upper</span><span class="p">,</span>         <span class="c1"># upper-case conversion char</span>
+        <span class="s1">'t'</span> <span class="p">:</span> <span class="nb">str</span><span class="o">.</span><span class="n">title</span><span class="p">,</span>         <span class="c1"># title-case conversion char</span>
+        <span class="s1">'c'</span> <span class="p">:</span> <span class="nb">str</span><span class="o">.</span><span class="n">capitalize</span>     <span class="c1"># capitalization conversion char</span>
+    <span class="p">}</span>
+
+<div class="viewcode-block" id="PathFormatter.__init__">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fmt</span><span class="p">,</span> <span class="n">expandvars</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">expanduser</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">env_defaults</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Constructor which takes fmt string as argument.</span>
+<span class="sd">        '''</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_fmt</span>        <span class="o">=</span> <span class="n">fmt</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_expandvars</span> <span class="o">=</span> <span class="n">expandvars</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_expanduser</span> <span class="o">=</span> <span class="n">expanduser</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_env</span>        <span class="o">=</span> <span class="n">ChainMap</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">,</span><span class="n">env_defaults</span><span class="p">)</span>  \
+                           <span class="k">if</span> <span class="n">env_defaults</span> <span class="k">else</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span>
+        <span class="k">return</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">()</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Make PathFormatter instances callable by calling vformat method</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">vformat</span><span class="p">(</span><span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">)</span>
+
+<div class="viewcode-block" id="PathFormatter.convert_field">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter.convert_field">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">convert_field</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">val</span><span class="p">,</span> <span class="n">c</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Use custom conversion characters for formatting fields in</span>
+<span class="sd">        lower/upper/... case.</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">conv_map</span><span class="p">[</span><span class="n">c</span><span class="p">](</span><span class="n">val</span><span class="p">)</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">conv_map</span> <span class="k">else</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">convert_field</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PathFormatter.get_value">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter.get_value">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_value</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        get value</span>
+<span class="sd">        '''</span>
+        <span class="k">if</span> <span class="n">key</span><span class="o">==</span><span class="s1">'ENV'</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">_expandvars</span><span class="p">:</span>
+            <span class="n">retval</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_env</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">retval</span> <span class="o">=</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">retval</span></div>
+
+    
+<div class="viewcode-block" id="PathFormatter.format">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter.format">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">format</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Use _fmt attribute for formatting and return Path instance.</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">vformat</span><span class="p">(</span><span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">)</span></div>
+
+    
+<div class="viewcode-block" id="PathFormatter.vformat">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter.vformat">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">vformat</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Use _fmt attribute for formatting and return Path instance.</span>
+<span class="sd">        '''</span>
+        <span class="n">fmt</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_fmt</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_expandvars</span><span class="p">:</span>
+            <span class="n">fmt</span> <span class="o">=</span> <span class="n">expandvars</span><span class="p">(</span><span class="n">fmt</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_env</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_expanduser</span><span class="p">:</span>
+            <span class="n">fmt</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">expanduser</span><span class="p">(</span><span class="n">fmt</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">pathlib</span><span class="o">.</span><span class="n">Path</span><span class="p">(</span><span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">vformat</span><span class="p">(</span><span class="n">fmt</span><span class="p">,</span> <span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">))</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="PathMatcher">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">PathMatcher</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Matcher object for matching paths against a regular expression.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ---------- </span>
+<span class="sd">    pattern : str</span>
+<span class="sd">         The regular expression used for matching.</span>
+<span class="sd">    flags : int</span>
+<span class="sd">         Flags for the regular expression.</span>
+<span class="sd">    pmap : callable or None</span>
+<span class="sd">         A mapping function to be applied to the path, e.g. os.path.dirname or</span>
+<span class="sd">         os.path.basename. If None, the path is used unmodified for matching.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    ---------- </span>
+<span class="sd">    &gt;&gt;&gt; import os, pathutils, pathlib</span>
+<span class="sd">    &gt;&gt;&gt; # create testfile</span>
+<span class="sd">    &gt;&gt;&gt; p = pathlib.Path('./msg3-sevi-20130512T120000Z-test.dat')</span>
+<span class="sd">    &gt;&gt;&gt; p.write_text('x')</span>
+<span class="sd">    &gt;&gt;&gt; # create PathMatcher</span>
+<span class="sd">    &gt;&gt;&gt; kwargs = {</span>
+<span class="sd">    &gt;&gt;&gt;     'pathmap' :  os.path.basename,</span>
+<span class="sd">    &gt;&gt;&gt;     'groupmap' : {'time': lambda s: datetime.datetime.strptime(s,'%Y%m%d%H%MZ')}</span>
+<span class="sd">    &gt;&gt;&gt; }</span>
+<span class="sd">    &gt;&gt;&gt; pm = pathutil.PathMatcher('^(?P&lt;sat&gt;msg\d)-sevi-(?P&lt;time&gt;\d{8}T\d{6}Z)', **kwargs)</span>
+<span class="sd">    &gt;&gt;&gt; # match path, returning a PathMatch object</span>
+<span class="sd">    &gt;&gt;&gt; m = pm.match(p)</span>
+<span class="sd">    &gt;&gt;&gt; # access fields by name</span>
+<span class="sd">    &gt;&gt;&gt; print(m['sat'],m['time'])</span>
+<span class="sd">    &gt;&gt;&gt; # m is Path-like object, so can be passed to os file functions</span>
+<span class="sd">    &gt;&gt;&gt; os.unlink(m)</span>
+<span class="sd">    '''</span>
+
+<div class="viewcode-block" id="PathMatcher.__init__">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">pattern</span><span class="p">,</span> <span class="n">flags</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">full</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">pathmap</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">keymap</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">valmap</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        '''</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">pattern</span><span class="p">,</span> <span class="n">flags</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_pathmap</span> <span class="o">=</span> <span class="n">pathmap</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span> <span class="o">=</span> <span class="n">keymap</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span> <span class="o">=</span> <span class="n">valmap</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_full</span> <span class="o">=</span> <span class="n">full</span>
+        <span class="k">return</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">fullmatch</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_full</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+
+<div class="viewcode-block" id="PathMatcher.match">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher.match">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">match</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">p</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Match the path</span>
+<span class="sd">        '''</span>
+        <span class="n">_p</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pathmap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pathmap</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">))</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pattern</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="n">_p</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PathMatch</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span><span class="p">)</span> <span class="k">if</span> <span class="n">m</span> <span class="k">else</span> <span class="kc">None</span></div>
+
+
+<div class="viewcode-block" id="PathMatcher.fullmatch">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher.fullmatch">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fullmatch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">p</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="n">_p</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pathmap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pathmap</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">))</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pattern</span><span class="o">.</span><span class="n">fullmatch</span><span class="p">(</span><span class="n">_p</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PathMatch</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span><span class="p">)</span> <span class="k">if</span> <span class="n">m</span> <span class="k">else</span> <span class="kc">None</span></div>
+</div>
+
+
+<div class="viewcode-block" id="PathMatch">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">PathMatch</span><span class="p">(</span><span class="n">AbcMapping</span><span class="p">):</span>
+
+    <span class="c1"># define fixed set of slots to limit memory usage</span>
+    <span class="vm">__slots__</span> <span class="o">=</span> <span class="p">(</span> <span class="s1">'_match'</span><span class="p">,</span> <span class="s1">'_path'</span><span class="p">,</span> <span class="s1">'_keymap'</span><span class="p">,</span> <span class="s1">'_valmap'</span> <span class="p">)</span>
+
+<div class="viewcode-block" id="PathMatch.__init__">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">path</span><span class="p">,</span> <span class="n">match</span><span class="p">,</span> <span class="n">keymap</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">valmap</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="c1"># store path/match as attributes</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_path</span> <span class="o">=</span> <span class="n">path</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_match</span> <span class="o">=</span> <span class="n">match</span>
+        <span class="c1"># setup keymapping</span>
+        <span class="k">if</span> <span class="n">keymap</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">k</span><span class="p">,</span><span class="n">v</span> <span class="ow">in</span> <span class="n">keymap</span><span class="p">:</span>
+                <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">k</span><span class="p">)</span><span class="o">!=</span><span class="nb">str</span><span class="p">:</span> 
+                    <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Illegal key in keymap, must be string'</span><span class="p">)</span>
+                <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">v</span><span class="p">)</span><span class="o">!=</span><span class="nb">int</span><span class="p">:</span>
+                    <span class="n">keymap</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="o">.</span><span class="n">re</span><span class="o">.</span><span class="n">groupindex</span><span class="p">[</span><span class="n">k</span><span class="p">]</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span> <span class="o">=</span> <span class="n">Chainmap</span><span class="p">(</span><span class="n">keymap</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="o">.</span><span class="n">re</span><span class="o">.</span><span class="n">groupindex</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span> <span class="o">=</span>  <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="o">.</span><span class="n">re</span><span class="o">.</span><span class="n">groupindex</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span>  <span class="o">=</span> <span class="n">valmap</span> <span class="k">if</span> <span class="n">valmap</span> <span class="k">else</span> <span class="p">{}</span>
+        <span class="k">return</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__fspath__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Dunder method to implement PathLike protocol, see:</span>
+<span class="sd">        https://docs.python.org/3/library/os.html#os.PathLike</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_path</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__getitem__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Dunder method to implement item lookup</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__getattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Dunder method to implement attribute lookup</span>
+<span class="sd">        '''</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">IndexError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">AttributeError</span><span class="p">(</span><span class="o">*</span><span class="n">e</span><span class="o">.</span><span class="n">args</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__len__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Dunder method to implement len(obj)</span>
+<span class="sd">        '''</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="o">.</span><span class="n">re</span><span class="o">.</span><span class="n">groups</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__iter__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
+<span class="sd">        Dunder method for iterator</span>
+<span class="sd">        '''</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="p">)):</span>
+            <span class="k">yield</span> <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">id</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
+
+<div class="viewcode-block" id="PathMatch.group">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch.group">[docs]</a>
+    <span class="nd">@lru_cache</span><span class="p">(</span><span class="n">maxsize</span><span class="o">=</span><span class="mi">32</span><span class="p">)</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">group</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">key</span><span class="p">):</span>
+        <span class="n">k</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span> <span class="k">else</span> <span class="n">key</span>
+        <span class="n">v</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_match</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span><span class="p">[</span><span class="n">key</span><span class="p">](</span><span class="n">v</span><span class="p">)</span> <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_valmap</span> <span class="k">else</span> <span class="n">v</span></div>
+
+
+<div class="viewcode-block" id="PathMatch.groups">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch.groups">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">groups</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">self_</span><span class="p">)))</span></div>
+
+
+<div class="viewcode-block" id="PathMatch.groupdict">
+<a class="viewcode-back" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch.groupdict">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">groupdict</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span><span class="bp">self</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_keymap</span><span class="o">.</span><span class="n">keys</span><span class="p">()}</span></div>
+</div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

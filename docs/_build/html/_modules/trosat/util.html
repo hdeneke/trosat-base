@@ -1,0 +1,331 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.util &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../api/trosat.html">trosat package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../api/trosat.html#submodules">Submodules</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.cfconv.html">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.cfconv.html#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.sunpos.html">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.sunpos.html#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/generated/trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/generated/trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">trosat.util</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for trosat.util</h1><div class="highlight"><pre>
+<span></span><span class="ch">#!/usr/bin/env python</span>
+<span class="c1"># -*- coding: utf-8 -*-</span>
+<span class="c1">#</span>
+<span class="c1"># This file is part of the TROPOS Satellite Library (TROSAT) developed </span>
+<span class="c1"># within the satellite work group at TROPOS.</span>
+<span class="c1">#</span>
+<span class="c1"># TROSAT is free software; you can redistribute it and/or modify</span>
+<span class="c1"># it under the terms of the GNU General Public License as published by</span>
+<span class="c1"># the Free Software Foundation; either version 3 of the License, or</span>
+<span class="c1"># (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1"># This program is distributed in the hope that it will be useful,</span>
+<span class="c1"># but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1"># MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1"># GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1"># You should have received a copy of the GNU General Public License</span>
+<span class="c1"># along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.</span>
+<span class="c1">#</span>
+<span class="c1"># Author/Copyright(2012-2026):</span>
+<span class="c1"># * Hartwig Deneke (deneke@tropos.de)</span>
+<span class="c1">#</span>
+<span class="c1"># Contributors</span>
+<span class="c1"># * Sebastian Bley</span>
+<span class="c1"># * Fabian Senf</span>
+<span class="c1"># * Frank Werner</span>
+<span class="c1"># * Jonas Witthuhn</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">jsonpath_ng.ext</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span> <span class="k">as</span> <span class="n">_jp_parse_nocache</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">lru_cache</span><span class="p">,</span> <span class="n">reduce</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">operator</span><span class="w"> </span><span class="kn">import</span> <span class="n">attrgetter</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+
+<span class="c1"># cached parser for json-path expressions</span>
+<span class="n">_parse_jspath</span> <span class="o">=</span> <span class="n">lru_cache</span><span class="p">(</span><span class="n">_jp_parse_nocache</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="dict2uuid">
+<a class="viewcode-back" href="../../api/generated/trosat.util.html#trosat.util.dict2uuid">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">dict2uuid</span><span class="p">(</span><span class="n">d</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Generate a uuid for a dict-like object</span>
+
+<span class="sd">    Code based on:</span>
+<span class="sd">    https://gist.github.com/azylinski/b61116f74c609cf3b7a4b28d7da65c96</span>
+<span class="sd">    </span>
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    d : dict-like</span>
+<span class="sd">       the dictionary</span>
+<span class="sd">    </span>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    uuid : str</span>
+<span class="sd">       string corresponding to the UUID for the dictionary</span>
+<span class="sd">    '''</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">uuid</span><span class="w"> </span><span class="kn">import</span> <span class="n">NAMESPACE_DNS</span><span class="p">,</span> <span class="n">uuid3</span>
+    <span class="c1"># convert req to JSON</span>
+    <span class="n">jstr</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="c1"># return uuid3 string</span>
+    <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="n">uuid3</span><span class="p">(</span><span class="n">NAMESPACE_DNS</span><span class="p">,</span> <span class="n">jstr</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="get_jspath_node">
+<a class="viewcode-back" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_node">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_jspath_node</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">jspth</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    get nodes from a nested dictionary using JSONPath expressions</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    d : dict-like</span>
+<span class="sd">       the nested dictionary</span>
+<span class="sd">    jspth : str</span>
+<span class="sd">       a JSONPath string</span>
+<span class="sd">    type : callable, optional</span>
+<span class="sd">       a callable applied to the node</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Any</span>
+<span class="sd">        The node obtained from the nested dict or None</span>
+<span class="sd">    '''</span>
+
+    <span class="n">jexpr</span> <span class="o">=</span> <span class="n">_parse_jspath</span><span class="p">(</span><span class="n">jspth</span><span class="p">)</span>
+    <span class="n">mtch</span> <span class="o">=</span> <span class="n">jexpr</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">mtch</span><span class="p">)</span><span class="o">==</span><span class="mi">0</span><span class="p">:</span> <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">mval</span> <span class="o">=</span> <span class="n">mtch</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span>
+    <span class="k">return</span> <span class="nb">type</span><span class="p">(</span><span class="n">mval</span><span class="p">)</span> <span class="k">if</span> <span class="nb">type</span> <span class="k">else</span> <span class="n">mval</span></div>
+
+
+
+<div class="viewcode-block" id="get_jspath_iter">
+<a class="viewcode-back" href="../../api/generated/trosat.util.html#trosat.util.get_jspath_iter">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_jspath_iter</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">jspth</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+    <span class="n">expr</span> <span class="o">=</span> <span class="n">_parse_jspath</span><span class="p">(</span><span class="n">jspth</span><span class="p">)</span>
+    <span class="k">yield from</span> <span class="nb">map</span><span class="p">(</span><span class="n">attrgetter</span><span class="p">(</span><span class="s1">'value'</span><span class="p">),</span> <span class="n">expr</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="n">d</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="md5sum">
+<a class="viewcode-back" href="../../api/generated/trosat.util.html#trosat.util.md5sum">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">md5sum</span><span class="p">(</span><span class="n">fn</span><span class="p">,</span> <span class="n">chunk_size</span><span class="o">=</span><span class="mi">8192</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    Calculate the MD5 checksum of a file</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    fn : str or path-like</span>
+<span class="sd">    chunk_size : int, optional</span>
+<span class="sd">         the size of the chunks to read (in bytes)</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">      md5 digest: str</span>
+<span class="sd">    '''</span>
+
+    <span class="n">cks</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">fn</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="nb">iter</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="n">chunk_size</span><span class="p">),</span> <span class="sa">b</span><span class="s1">''</span><span class="p">):</span>
+            <span class="n">cks</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">chunk</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">cks</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span></div>
+
+
+<div class="viewcode-block" id="get_nested">
+<a class="viewcode-back" href="../../api/generated/trosat.util.html#trosat.util.get_nested">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_nested</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">keys</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s2">"."</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''</span>
+<span class="sd">    get item from nested dictionary</span>
+<span class="sd">    </span>
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    keys : tuple of str or str</span>
+<span class="sd">       the sequence of keys to get</span>
+<span class="sd">    sep : str</span>
+<span class="sd">       split keys usi</span>
+<span class="sd">    </span>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    retval : j</span>
+<span class="sd">        returns the value of the nested dict</span>
+<span class="sd">    '''</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="n">keys</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">sep</span><span class="p">)</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">keys</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="k">else</span> <span class="n">keys</span>
+    <span class="k">return</span> <span class="n">reduce</span><span class="p">(</span><span class="k">lambda</span> <span class="n">d</span><span class="p">,</span><span class="n">k</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="k">if</span> <span class="n">d</span> <span class="k">else</span> <span class="kc">None</span><span class="p">,</span> <span class="n">keys</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

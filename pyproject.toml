@@ -45,11 +45,14 @@ classifiers = [
 [project.optional-dependencies]
 dev = [
     "build>=0.10.0",
+    "sphinx>=7.0",
+    "sphinx-rtd-theme>=2.0",
+    "sphinx-autodoc-typehints>=1.25",
 ]
 
 [project.urls]
 Homepage = "https://github.com/hdeneke/trosat-base"
-Documentation = "https://github.com/hdeneke/trosat-base#readme"
+Documentation = "https://trosat-base.readthedocs.io/"
 Source = "https://github.com/hdeneke/trosat-base"
 Issues = "https://github.com/hdeneke/trosat-base/issues"
 Changelog = "https://github.com/hdeneke/trosat-base/blob/main/CHANGELOG.md"

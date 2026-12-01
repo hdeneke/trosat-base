@@ -1,0 +1,587 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trosat.sunpos &mdash; trosat-base 0.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7026087e"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="trosat.util" href="trosat.util.html" />
+    <link rel="prev" title="trosat.pathutil" href="trosat.pathutil.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            trosat-base
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="../trosat.html">trosat package</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../trosat.html#submodules">Submodules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="trosat.cds.html">trosat.cds</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.request_has_children"><code class="docutils literal notranslate"><span class="pre">request_has_children()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.read_requests"><code class="docutils literal notranslate"><span class="pre">read_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.expand_requests"><code class="docutils literal notranslate"><span class="pre">expand_requests()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.ApiSession"><code class="docutils literal notranslate"><span class="pre">ApiSession</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.EpDict"><code class="docutils literal notranslate"><span class="pre">EpDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.JobsApi"><code class="docutils literal notranslate"><span class="pre">JobsApi</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cds.html#trosat.cds.download_url"><code class="docutils literal notranslate"><span class="pre">download_url()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.cfconv.html">trosat.cfconv</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.val2type"><code class="docutils literal notranslate"><span class="pre">val2type()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.CfDict"><code class="docutils literal notranslate"><span class="pre">CfDict</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.get_cfattrs_astype"><code class="docutils literal notranslate"><span class="pre">get_cfattrs_astype()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.read_cfjson"><code class="docutils literal notranslate"><span class="pre">read_cfjson()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.File"><code class="docutils literal notranslate"><span class="pre">File</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.create_file"><code class="docutils literal notranslate"><span class="pre">create_file()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.cfconv.html#trosat.cfconv.get_coverage"><code class="docutils literal notranslate"><span class="pre">get_coverage()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.coord.html">trosat.coord</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.ecef2lla"><code class="docutils literal notranslate"><span class="pre">ecef2lla()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.lla2ecef"><code class="docutils literal notranslate"><span class="pre">lla2ecef()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.view2enu"><code class="docutils literal notranslate"><span class="pre">view2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.enu2view"><code class="docutils literal notranslate"><span class="pre">enu2view()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.lat2re"><code class="docutils literal notranslate"><span class="pre">lat2re()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.rot_ecef2enu"><code class="docutils literal notranslate"><span class="pre">rot_ecef2enu()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.coord.html#trosat.coord.rot_enu2ecef"><code class="docutils literal notranslate"><span class="pre">rot_enu2ecef()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.numpy_ext.html">trosat.numpy_ext</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.minmax"><code class="docutils literal notranslate"><span class="pre">minmax()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.testbit"><code class="docutils literal notranslate"><span class="pre">testbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.setbit"><code class="docutils literal notranslate"><span class="pre">setbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.clearbit"><code class="docutils literal notranslate"><span class="pre">clearbit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.togglebit"><code class="docutils literal notranslate"><span class="pre">togglebit()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.popcount32"><code class="docutils literal notranslate"><span class="pre">popcount32()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.popcount64"><code class="docutils literal notranslate"><span class="pre">popcount64()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.countbits"><code class="docutils literal notranslate"><span class="pre">countbits()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.get_bbox_slices"><code class="docutils literal notranslate"><span class="pre">get_bbox_slices()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.hist_nd"><code class="docutils literal notranslate"><span class="pre">hist_nd()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.numpy_ext.html#trosat.numpy_ext.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.pathutil.html">trosat.pathutil</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.expandvars"><code class="docutils literal notranslate"><span class="pre">expandvars()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.expandpath"><code class="docutils literal notranslate"><span class="pre">expandpath()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathFormatter"><code class="docutils literal notranslate"><span class="pre">PathFormatter</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathMatcher"><code class="docutils literal notranslate"><span class="pre">PathMatcher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.pathutil.html#trosat.pathutil.PathMatch"><code class="docutils literal notranslate"><span class="pre">PathMatch</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">trosat.sunpos</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.units"><code class="docutils literal notranslate"><span class="pre">units</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.sincos"><code class="docutils literal notranslate"><span class="pre">sincos()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.to_units"><code class="docutils literal notranslate"><span class="pre">to_units()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.to_julday"><code class="docutils literal notranslate"><span class="pre">to_julday()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.ecliptic_longitude"><code class="docutils literal notranslate"><span class="pre">ecliptic_longitude()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.obliquity_of_ecliptic"><code class="docutils literal notranslate"><span class="pre">obliquity_of_ecliptic()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.right_ascension"><code class="docutils literal notranslate"><span class="pre">right_ascension()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.declination"><code class="docutils literal notranslate"><span class="pre">declination()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.celestial_coordinates"><code class="docutils literal notranslate"><span class="pre">celestial_coordinates()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.mean_sidereal_time"><code class="docutils literal notranslate"><span class="pre">mean_sidereal_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.equation_of_time"><code class="docutils literal notranslate"><span class="pre">equation_of_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.apparent_time"><code class="docutils literal notranslate"><span class="pre">apparent_time()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.hour_angle"><code class="docutils literal notranslate"><span class="pre">hour_angle()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.sun_angles"><code class="docutils literal notranslate"><span class="pre">sun_angles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#trosat.sunpos.earth_sun_distance"><code class="docutils literal notranslate"><span class="pre">earth_sun_distance()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="trosat.util.html">trosat.util</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.dict2uuid"><code class="docutils literal notranslate"><span class="pre">dict2uuid()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_jspath_node"><code class="docutils literal notranslate"><span class="pre">get_jspath_node()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_jspath_iter"><code class="docutils literal notranslate"><span class="pre">get_jspath_iter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.md5sum"><code class="docutils literal notranslate"><span class="pre">md5sum()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="trosat.util.html#trosat.util.get_nested"><code class="docutils literal notranslate"><span class="pre">get_nested()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">trosat-base</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../trosat.html">trosat package</a></li>
+      <li class="breadcrumb-item active">trosat.sunpos</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/api/generated/trosat.sunpos.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="module-trosat.sunpos">
+<span id="trosat-sunpos"></span><h1>trosat.sunpos<a class="headerlink" href="#module-trosat.sunpos" title="Link to this heading"></a></h1>
+<p>sunpos.py contains functions for calculation of the sun position, based on an
+algorithm from the Astronomical Alamanac. This algorithm was compared in
+Michalsky (1988a,1988b) with other approximate formulae and was found to be
+the most accurate. It is therefore recommended by the WMO Guide to
+Meteorological Instruments and Methods of Observations for practical
+application.</p>
+<p class="rubric">References</p>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id1" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></span>
+<p>United States Naval Observatory, 1993: The Astronomical Almanac,
+Nautical Almanac Office, Washington DC.</p>
+</aside>
+<aside class="footnote brackets" id="id2" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></span>
+<p>Michalsky, J.J., 1988a: The astronomical almanac’s algorithm for
+approximate solar position (1950–2050).</p>
+</aside>
+<aside class="footnote brackets" id="id3" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></span>
+<p>Michalsky, J.J., 1988b: Errata. The astronomical almanac’s algorithm
+for approximate solar position (1950–2050).</p>
+</aside>
+<aside class="footnote brackets" id="id4" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></span>
+<p>World Meteorological Organization, 2014: Guide to Meteorological
+Instruments and Methods of Observation. Geneva, Switzerland, World
+Meteorological Organization, 1128p. (WMO-No.8, 2014).</p>
+</aside>
+</aside>
+<p class="rubric">Functions</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.apparent_time" title="trosat.sunpos.apparent_time"><code class="xref py py-obj docutils literal notranslate"><span class="pre">apparent_time</span></code></a>(time[, lon, units])</p></td>
+<td><p>Calculate either Greenwich or local apparent time</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.celestial_coordinates" title="trosat.sunpos.celestial_coordinates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">celestial_coordinates</span></code></a>([time, units])</p></td>
+<td><p>Calculate the celestial coordinates of the sun (declination and right ascension)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.declination" title="trosat.sunpos.declination"><code class="xref py py-obj docutils literal notranslate"><span class="pre">declination</span></code></a>([time, l, ep, units])</p></td>
+<td><p>Calculate the declination of the sun</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.earth_sun_distance" title="trosat.sunpos.earth_sun_distance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">earth_sun_distance</span></code></a>(time)</p></td>
+<td><p>Calculate the earth sun distance</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.ecliptic_longitude" title="trosat.sunpos.ecliptic_longitude"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ecliptic_longitude</span></code></a>(time[, units])</p></td>
+<td><p>Calculate the ecliptic longitude</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.equation_of_time" title="trosat.sunpos.equation_of_time"><code class="xref py py-obj docutils literal notranslate"><span class="pre">equation_of_time</span></code></a>(time[, units])</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.hour_angle" title="trosat.sunpos.hour_angle"><code class="xref py py-obj docutils literal notranslate"><span class="pre">hour_angle</span></code></a>([time, lon, mst, ra, units])</p></td>
+<td><p>Calculate the Greenwich or local hour angle</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.mean_sidereal_time" title="trosat.sunpos.mean_sidereal_time"><code class="xref py py-obj docutils literal notranslate"><span class="pre">mean_sidereal_time</span></code></a>([time, lon, units])</p></td>
+<td><p>Calculate either Greenwich or local sidereal time</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.obliquity_of_ecliptic" title="trosat.sunpos.obliquity_of_ecliptic"><code class="xref py py-obj docutils literal notranslate"><span class="pre">obliquity_of_ecliptic</span></code></a>(time[, units])</p></td>
+<td><p>Calculate the obliquity of the ecliptic</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.right_ascension" title="trosat.sunpos.right_ascension"><code class="xref py py-obj docutils literal notranslate"><span class="pre">right_ascension</span></code></a>([time, l, ep, units])</p></td>
+<td><p>Calculate the right ascension of the sun</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.sincos" title="trosat.sunpos.sincos"><code class="xref py py-obj docutils literal notranslate"><span class="pre">sincos</span></code></a>(x)</p></td>
+<td><p>Evaluate sin/cos simultaneously</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.sun_angles" title="trosat.sunpos.sun_angles"><code class="xref py py-obj docutils literal notranslate"><span class="pre">sun_angles</span></code></a>(time, lat, lon[, units])</p></td>
+<td><p>Calculate the sun angles</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.to_julday" title="trosat.sunpos.to_julday"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_julday</span></code></a>(time[, epoch])</p></td>
+<td><p>Convert various representations of time to Julian date, including ndarrays, lists or scalars of datetime and datetime64</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#trosat.sunpos.to_units" title="trosat.sunpos.to_units"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_units</span></code></a>(x, from_units, to_units)</p></td>
+<td><p>Convert between hours, degrees and radians</p></td>
+</tr>
+</tbody>
+</table>
+<p class="rubric">Classes</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><code class="xref py py-obj docutils literal notranslate"><span class="pre">units</span></code></a>(value)</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+<dl class="py class">
+<dt class="sig sig-object py" id="trosat.sunpos.units">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">units</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#units"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.units" title="Link to this definition"></a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.IntEnum" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntEnum</span></code></a></p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.DEGREES">
+<span class="sig-name descname"><span class="pre">DEGREES</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#trosat.sunpos.units.DEGREES" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.DEG">
+<span class="sig-name descname"><span class="pre">DEG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#trosat.sunpos.units.DEG" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.D">
+<span class="sig-name descname"><span class="pre">D</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#trosat.sunpos.units.D" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.RADIANS">
+<span class="sig-name descname"><span class="pre">RADIANS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#trosat.sunpos.units.RADIANS" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.RAD">
+<span class="sig-name descname"><span class="pre">RAD</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#trosat.sunpos.units.RAD" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.R">
+<span class="sig-name descname"><span class="pre">R</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#trosat.sunpos.units.R" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.HOURS">
+<span class="sig-name descname"><span class="pre">HOURS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#trosat.sunpos.units.HOURS" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.HR">
+<span class="sig-name descname"><span class="pre">HR</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#trosat.sunpos.units.HR" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="trosat.sunpos.units.H">
+<span class="sig-name descname"><span class="pre">H</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#trosat.sunpos.units.H" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.sincos">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">sincos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#sincos"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.sincos" title="Link to this definition"></a></dt>
+<dd><p>Evaluate sin/cos simultaneously</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.to_units">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">to_units</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">from_units</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">to_units</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#to_units"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.to_units" title="Link to this definition"></a></dt>
+<dd><p>Convert between hours, degrees and radians</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>x</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The value to convert</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>x</strong> – x, given in the specified units</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.to_julday">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">to_julday</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">epoch</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">np.datetime64('2000-01-01T12:00')</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#to_julday"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.to_julday" title="Link to this definition"></a></dt>
+<dd><p>Convert various representations of time to Julian date,
+including ndarrays, lists or scalars of datetime and datetime64</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – A representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>epoch</strong> (<em>np.datetime64</em><em>, </em><em>default JD2000.0</em>) – The epoch to use for the calculation</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>time</strong> – The fractional number of days since the epoch</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.ecliptic_longitude">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">ecliptic_longitude</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.DEGREES</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#ecliptic_longitude"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.ecliptic_longitude" title="Link to this definition"></a></dt>
+<dd><p>Calculate the ecliptic longitude</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>l</strong> – The ecliptic longitude</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.obliquity_of_ecliptic">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">obliquity_of_ecliptic</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.DEGREES</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#obliquity_of_ecliptic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.obliquity_of_ecliptic" title="Link to this definition"></a></dt>
+<dd><p>Calculate the obliquity of the ecliptic</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ep</strong> – The obliquity of the ecliptic</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.right_ascension">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">right_ascension</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">l</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ep</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.RADIANS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#right_ascension"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.right_ascension" title="Link to this definition"></a></dt>
+<dd><p>Calculate the right ascension of the sun</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em><em>, or </em><em>None</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>l</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The ecliptic longitude, in degrees. If None, it is calculated from time</p></li>
+<li><p><strong>ep</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The obliquity of the ecliptic, in degrees. If None, it is calculated from time</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em>, </em><em>default DEGREES</em>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ra</strong> – The right ascension</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.declination">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">declination</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">l</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ep</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.RADIANS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#declination"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.declination" title="Link to this definition"></a></dt>
+<dd><p>Calculate the declination of the sun</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>l</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The ecliptic longitude, in degrees. If None, it is calculated from time</p></li>
+<li><p><strong>ep</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The obliquity of the ecliptic, in degrees. If None, it is calculated from time</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>l</strong> – The ecliptic longitude</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.celestial_coordinates">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">celestial_coordinates</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.RADIANS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#celestial_coordinates"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.celestial_coordinates" title="Link to this definition"></a></dt>
+<dd><p>Calculate the celestial coordinates of the sun (declination and right ascension)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return values</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>dec, ra</strong> – The declination and right ascension</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)">tuple</a> of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarrays of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.mean_sidereal_time">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">mean_sidereal_time</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lon</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.HOURS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#mean_sidereal_time"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.mean_sidereal_time" title="Link to this definition"></a></dt>
+<dd><p>Calculate either Greenwich or local sidereal time</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>lon</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>array</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default None</em>) – The longitude in degrees, for calculation of LMST. If None, GMST is returned</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>gmst or lmst</strong> – Greenwich or local sidereal time</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.equation_of_time">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">equation_of_time</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.HOURS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#equation_of_time"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.equation_of_time" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.apparent_time">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">apparent_time</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lon</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.HOURS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#apparent_time"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.apparent_time" title="Link to this definition"></a></dt>
+<dd><p>Calculate either Greenwich or local apparent time</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>lon</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>array</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default None</em>) – The longitude in degrees, for calculation of LMST. If None, GMST is returned</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>gat or lat</strong> – Greenwich or local apparent time</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.hour_angle">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">hour_angle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lon</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mst</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ra</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.HOURS</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#hour_angle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.hour_angle" title="Link to this definition"></a></dt>
+<dd><p>Calculate the Greenwich or local hour angle</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>lon</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>array</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default None</em>) – The longitude in degrees, for calculation of the local hour angle. If None,
+the Greenwich hour angle is returned</p></li>
+<li><p><strong>mst</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The mean sideral time. If None, it is calculated internally.</p></li>
+<li><p><strong>ra</strong> (<em>None</em><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>ndarray</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – The right ascension. If None, it is calculated internally.</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ha</strong> – The Greenwich or local hour angle</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.sun_angles">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">sun_angles</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lon</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">units.DEGREES</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#sun_angles"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.sun_angles" title="Link to this definition"></a></dt>
+<dd><p>Calculate the sun angles</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p></li>
+<li><p><strong>lat</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>array</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default None</em>) – The latitude in degrees for the calculation</p></li>
+<li><p><strong>lon</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>array</em><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default None</em>) – The latitude in degrees for the calculation</p></li>
+<li><p><strong>units</strong> (<a class="reference internal" href="#trosat.sunpos.units" title="trosat.sunpos.units"><em>units</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Units of the return value</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>szen,sazi</strong> – The solar zenith and azimuth angle</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)">tuple</a> of floats or ndarrays of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="trosat.sunpos.earth_sun_distance">
+<span class="sig-prename descclassname"><span class="pre">trosat.sunpos.</span></span><span class="sig-name descname"><span class="pre">earth_sun_distance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/trosat/sunpos.html#earth_sun_distance"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#trosat.sunpos.earth_sun_distance" title="Link to this definition"></a></dt>
+<dd><p>Calculate the earth sun distance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em>, </em><em>ndarray</em><em>, or </em><em>scalar</em><em> of </em><em>type float</em><em>, </em><em>datetime</em><em> or </em><em>datetime64</em>) – Representation of time. If float, interpreted as Julian date.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>esd</strong> – The earth-sun distance, in Astronomical units</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a> or ndarray of <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)">float</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="trosat.pathutil.html" class="btn btn-neutral float-left" title="trosat.pathutil" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="trosat.util.html" class="btn btn-neutral float-right" title="trosat.util" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2012-2026, Hartwig Deneke.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

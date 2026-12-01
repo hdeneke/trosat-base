@@ -1,0 +1,13 @@
+# Documentation dependencies for trosat-base
+
+# Core Sphinx
+sphinx>=7.0
+sphinx-rtd-theme>=2.0
+sphinx-autodoc-typehints>=1.25
+
+# Optional enhancements
+# sphinxcontrib-applehelp
+# sphinxcontrib-devhelp
+# sphinxcontrib-htmlhelp
+# sphinxcontrib-qthelp
+# sphinxcontrib-serializinghtml

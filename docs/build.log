@@ -1,0 +1,69 @@
+Sphinx v9.0.4 in Verwendung
+Lade Übersetzungen [en]…erledigt
+making output directory... erledigt
+loading intersphinx inventory 'python' from https://docs.python.org/3/objects.inv ...
+loading intersphinx inventory 'numpy' from https://numpy.org/doc/stable/objects.inv ...
+loading intersphinx inventory 'scipy' from https://docs.scipy.org/doc/scipy/objects.inv ...
+loading intersphinx inventory 'pandas' from https://pandas.pydata.org/docs/objects.inv ...
+loading intersphinx inventory 'xarray' from https://xarray.pydata.org/en/stable/objects.inv ...
+WARNING: failed to reach any of the inventories with the following issues:
+intersphinx inventory 'https://xarray.pydata.org/en/stable/objects.inv' not fetchable due to <class 'requests.exceptions.ConnectionError'>: HTTPSConnectionPool(host='xarray.pydata.org', port=443): Max retries exceeded with url: /en/stable/objects.inv (Caused by NameResolutionError("HTTPSConnection(host='xarray.pydata.org', port=443): Failed to resolve 'xarray.pydata.org' ([Errno 8] nodename nor servname provided, or not known)"))
+[autosummary] generating autosummary for: api/trosat.rst, index.rst
+[autosummary] generating autosummary for: /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.cds.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.cfconv.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.coord.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.numpy_ext.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.pathutil.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.sunpos.rst, /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/api/generated/trosat.util.rst
+building [mo]: targets for 0 po files that are out of date
+writing output... 
+building [html]: targets for 2 source files that are out of date
+updating environment: [new config] 9 added, 0 changed, 0 removed
+reading sources... [ 11%] api/generated/trosat.cds
+reading sources... [ 22%] api/generated/trosat.cfconv
+reading sources... [ 33%] api/generated/trosat.coord
+reading sources... [ 44%] api/generated/trosat.numpy_ext
+reading sources... [ 56%] api/generated/trosat.pathutil
+reading sources... [ 67%] api/generated/trosat.sunpos
+reading sources... [ 78%] api/generated/trosat.util
+reading sources... [ 89%] api/trosat
+reading sources... [100%] index
+
+/Users/deneke/src/git_repos/trosat-base/dev/trosat-base/src/trosat/sunpos.py:docstring of trosat.sunpos:10: WARNING: Footnote [1] is not referenced. [ref.footnote]
+/Users/deneke/src/git_repos/trosat-base/dev/trosat-base/src/trosat/sunpos.py:docstring of trosat.sunpos:12: WARNING: Footnote [2] is not referenced. [ref.footnote]
+/Users/deneke/src/git_repos/trosat-base/dev/trosat-base/src/trosat/sunpos.py:docstring of trosat.sunpos:14: WARNING: Footnote [3] is not referenced. [ref.footnote]
+/Users/deneke/src/git_repos/trosat-base/dev/trosat-base/src/trosat/sunpos.py:docstring of trosat.sunpos:16: WARNING: Footnote [4] is not referenced. [ref.footnote]
+looking for now-outdated files... none found
+pickling environment... erledigt
+checking consistency... erledigt
+preparing documents... erledigt
+copying assets... 
+copying static files... 
+Writing evaluated template result to /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/_build/html/_static/basic.css
+Writing evaluated template result to /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/_build/html/_static/language_data.js
+Writing evaluated template result to /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/_build/html/_static/documentation_options.js
+Writing evaluated template result to /Users/deneke/src/git_repos/trosat-base/dev/trosat-base/docs/_build/html/_static/js/versions.js
+copying static files: erledigt
+copying extra files... 
+copying extra files: erledigt
+copying assets: erledigt
+writing output... [ 11%] api/generated/trosat.cds
+writing output... [ 22%] api/generated/trosat.cfconv
+writing output... [ 33%] api/generated/trosat.coord
+writing output... [ 44%] api/generated/trosat.numpy_ext
+writing output... [ 56%] api/generated/trosat.pathutil
+writing output... [ 67%] api/generated/trosat.sunpos
+writing output... [ 78%] api/generated/trosat.util
+writing output... [ 89%] api/trosat
+writing output... [100%] index
+
+generating indices... genindex py-modindex erledigt
+highlighting module code... [ 14%] trosat.cds
+highlighting module code... [ 29%] trosat.cfconv
+highlighting module code... [ 43%] trosat.coord
+highlighting module code... [ 57%] trosat.numpy_ext
+highlighting module code... [ 71%] trosat.pathutil
+highlighting module code... [ 86%] trosat.sunpos
+highlighting module code... [100%] trosat.util
+
+writing additional pages... search erledigt
+dumping search index in English (code: en)... erledigt
+dumping object inventory... erledigt
+build succeeded, 5 warnings.
+
+The HTML pages are in _build/html.
