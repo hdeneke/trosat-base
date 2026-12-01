@@ -32,6 +32,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install build twine setuptools-scm
 
+      - name: Clean build artifacts
+        run: |
+          rm -rf dist/ build/ src/*.egg-info src/trosat*.egg-info
+
       - name: Build distributions
         run: |
           python -m build
@@ -69,4 +73,4 @@ jobs:
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
           verbose: true
-          skip_existing: true
+          skip-existing: true
